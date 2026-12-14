@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Bingo Pirámide 777 — sala de bingo de 75 bolas en bolívares." />
+    <meta name="theme-color" content="#0B48D1" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B48D1'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='24' font-weight='bold' fill='%23FFC107' text-anchor='middle'%3E777%3C/text%3E%3C/svg%3E" />
+    <title>Bingo Pirámide 777</title>
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <a class="marca" href="#/">
+        <span class="logo">777</span>
+        <span class="marca-texto">Bingo Pirámide</span>
+      </a>
+      <nav class="menu" aria-label="Secciones">
+        <a href="#/" data-nav="lobby">Lobby</a>
+        <a href="#/monedero" data-nav="monedero">Monedero</a>
+        <a href="#/token" data-nav="token">Token</a>
+        <a href="#/admin" data-nav="admin" hidden>Administración</a>
+      </nav>
+      <div class="sesion">
+        <span id="saldo" class="saldo">Bs 0,00</span>
+        <button id="btn-entrar" class="boton boton-claro" type="button">Entrar</button>
+        <div id="bloque-usuario" class="bloque-usuario" hidden>
+          <span id="nombre-usuario" class="nombre-usuario"></span>
+          <button id="btn-salir" class="boton boton-fantasma" type="button">Salir</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="vista" class="vista" aria-live="polite"></main>
+
+    <div id="aviso" class="aviso" role="status" hidden></div>
+
+    <dialog id="dialogo-acceso" class="dialogo">
+      <form id="form-acceso" class="formulario">
+        <h2 id="acceso-titulo">Entrar</h2>
+        <label>Correo electrónico
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label id="campo-nombre" hidden>Nombre de jugador
+          <input type="text" name="nombre" maxlength="40" autocomplete="nickname" />
+        </label>
+        <label>Contraseña
+          <input type="password" name="clave" minlength="8" autocomplete="current-password" required />
+        </label>
+        <p id="acceso-error" class="error" hidden></p>
+        <div class="acciones">
+          <button type="submit" class="boton" id="acceso-enviar">Entrar</button>
+          <button type="button" class="boton boton-fantasma" id="acceso-cambiar">Crear cuenta</button>
+          <button type="button" class="boton boton-fantasma" id="acceso-cerrar">Cerrar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="/js/app.js" defer></script>
+  </body>
+</html>

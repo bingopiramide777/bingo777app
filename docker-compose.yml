@@ -1,0 +1,21 @@
+services:
+  bingo:
+    build: .
+    image: bingo777
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      BINGO_DB: /data/bingo777.db
+      BINGO_ADMIN_EMAIL: ${BINGO_ADMIN_EMAIL:-bingopiramide777@gmail.com}
+      BINGO_ADMIN_CLAVE: ${BINGO_ADMIN_CLAVE:?define BINGO_ADMIN_CLAVE en .env}
+      POLYGONSCAN_API_KEY: ${POLYGONSCAN_API_KEY:-}
+      POLYGON_CONTRATO: ${POLYGON_CONTRATO:-0x09b839f03d6266a18A898bF0be37a4e2fB94b4c8}
+      BINGO_ESPERA: ${BINGO_ESPERA:-20}
+      BINGO_SORTEO: ${BINGO_SORTEO:-3}
+      BINGO_CIERRE: ${BINGO_CIERRE:-8}
+    volumes:
+      - bingo-datos:/data
+
+volumes:
+  bingo-datos:

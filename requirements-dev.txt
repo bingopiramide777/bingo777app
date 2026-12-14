@@ -1,0 +1,3 @@
+# La aplicación no tiene dependencias de ejecución: usa solo la biblioteca estándar.
+# Estas son las herramientas de desarrollo y pruebas.
+pytest>=8.0

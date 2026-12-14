@@ -13,6 +13,9 @@
 - Importes siempre en céntimos enteros; formato de salida con `bingo777.dinero`.
 - Las claves de API se leen de variables de entorno en el servidor y nunca llegan al cliente.
 - Las reglas del juego se validan en el servidor; el frontend solo dibuja el estado.
+- El servidor usa HTTP/1.1 con keep-alive: el mismo objeto `Manejador` atiende varias
+  peticiones seguidas, así que todo estado por petición (sesión, cookie pendiente) se
+  reinicia al inicio de `_despachar`.
 
 ## Estructura
 

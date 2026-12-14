@@ -1,5 +1,7 @@
 # Bingo Pirámide 777
 
+[![CI](https://github.com/bingopiramide777/bingo777app/actions/workflows/ci.yml/badge.svg)](https://github.com/bingopiramide777/bingo777app/actions/workflows/ci.yml)
+
 Sala de bingo de 75 bolas con cartones de 5×5, bombo sin repetición, cantadas verificadas
 contra las bolas sorteadas, cuentas de jugador, monedero en bolívares y salas propias.
 
